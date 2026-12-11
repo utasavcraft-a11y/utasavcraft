@@ -71,3 +71,4 @@ Netlify reads `netlify.toml` (build command `npm run build`, publish folder `dis
 This is a single-page app, so the page HTML is built in the browser. Google renders JavaScript and will index it. Some social-media link previews (WhatsApp, Facebook) only read the initial HTML, so every page shows the home page's preview card. If per-page previews matter, add prerendering later, for example by moving to React Router's framework mode with `prerender`.
 # utasavcraft
 # utasavcraft
+# utasavcraft
