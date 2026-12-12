@@ -6,6 +6,7 @@ export const ALT_BRAND = "Utsav Craft Events";
 export const TAGLINE = "Your Vision, Our Creation";
 export const INSTAGRAM = "https://www.instagram.com/utasavcraftevents";
 export const INSTAGRAM_HANDLE = "@utasavcraftevents";
+export const EMAIL = "utasavcraft@gmail.com";
 export const SERVICE_AREA = "Surat & surrounding areas, Gujarat";
 
 export const CONTACTS = {
@@ -190,6 +191,7 @@ export const LOCAL_BUSINESS_LD = {
   url: `${SITE_URL}/`,
   image: `${SITE_URL}${OG_IMAGE}`,
   telephone: CONTACTS.primary.tel,
+  email: EMAIL,
   address: { "@type": "PostalAddress", addressLocality: "Surat", addressRegion: "Gujarat", addressCountry: "IN" },
   areaServed: [{ "@type": "City", name: "Surat" }, { "@type": "State", name: "Gujarat" }],
   sameAs: [INSTAGRAM],

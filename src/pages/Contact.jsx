@@ -5,7 +5,7 @@ import Seo from "../components/Seo.jsx";
 import Icon from "../components/Icon.jsx";
 import { PageHero } from "../components/Sections.jsx";
 import {
-  BRAND, IMG, CONTACTS, INSTAGRAM, INSTAGRAM_HANDLE, EVENT_TYPES, GUEST_OPTIONS, BUDGET_OPTIONS, waLink,
+  BRAND, IMG, CONTACTS, EMAIL, INSTAGRAM, INSTAGRAM_HANDLE, EVENT_TYPES, GUEST_OPTIONS, BUDGET_OPTIONS, waLink,
 } from "../data/site.js";
 
 function ContactItem({ href, icon, label, title, sub }) {
@@ -15,8 +15,10 @@ function ContactItem({ href, icon, label, title, sub }) {
       <span><small>{label}</small><strong>{title}</strong><span>{sub}</span></span>
     </>
   );
+  // mailto: opens the mail app, so it must not open a blank tab
+  const newTab = href?.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {};
   return href ? (
-    <a className="contact-item" href={href} target="_blank" rel="noopener noreferrer">{body}</a>
+    <a className="contact-item" href={href} {...newTab}>{body}</a>
   ) : (
     <div className="contact-item">{body}</div>
   );
@@ -148,6 +150,7 @@ export default function Contact() {
             <div className="contact-list" data-anim="stagger">
               <ContactItem href={waLink()} icon="wa" label="Primary · WhatsApp / Call" title={primary.name} sub={primary.phone} />
               <ContactItem href={waLink(secondary.wa, "")} icon="wa" label="Secondary · WhatsApp / Call" title={secondary.name} sub={secondary.phone} />
+              <ContactItem href={`mailto:${EMAIL}`} icon="mail" label="Email" title={EMAIL} sub="Write to us anytime" />
               <ContactItem href={INSTAGRAM} icon="insta" label="Instagram" title={INSTAGRAM_HANDLE} sub="Latest setups & behind the scenes" />
               <ContactItem icon="pin" label="Service area" title="Surat, Gujarat" sub="Surat & surrounding areas" />
             </div>

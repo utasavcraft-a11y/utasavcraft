@@ -6,7 +6,7 @@ import PageTransition from "./PageTransition.jsx";
 import Cursor from "./Cursor.jsx";
 import { initSmoothScroll, scrollTo, lockScroll, ScrollTrigger, HEADER_OFFSET } from "../lib/motion.js";
 import {
-  NAV, CONTACTS, INSTAGRAM, INSTAGRAM_HANDLE, BRAND, ALT_BRAND, SERVICES, waLink,
+  NAV, CONTACTS, EMAIL, INSTAGRAM, INSTAGRAM_HANDLE, BRAND, ALT_BRAND, SERVICES, waLink,
 } from "../data/site.js";
 
 export function Brand({ onClick }) {
@@ -127,6 +127,7 @@ function Footer() {
               <a href={INSTAGRAM} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Icon name="insta" /></a>
               <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><Icon name="wa" /></a>
               <a href={`tel:${primary.tel}`} aria-label="Call"><Icon name="phone" /></a>
+              <a href={`mailto:${EMAIL}`} aria-label="Email"><Icon name="mail" /></a>
             </div>
           </div>
           <div>
@@ -146,6 +147,7 @@ function Footer() {
             <ul>
               <li><a href={`tel:${primary.tel}`}>{primary.name}<br /><span>{primary.phone}</span></a></li>
               <li><a href={`tel:${secondary.tel}`}>{secondary.name}<br /><span>{secondary.phone}</span></a></li>
+              <li><a href={`mailto:${EMAIL}`}>{EMAIL}</a></li>
               <li><a href={INSTAGRAM} target="_blank" rel="noopener noreferrer">{INSTAGRAM_HANDLE}</a></li>
               <li>Surat &amp; surrounding areas, Gujarat</li>
             </ul>
